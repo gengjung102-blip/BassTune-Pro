@@ -1,0 +1,14 @@
+{
+  "name": "basstune-pro",
+  "version": "1.0.0",
+  "private": true,
+  "description": "BassTune Pro — Dedicated Offline Bass Guitar Tuner",
+  "scripts": {
+    "build": "echo Static offline app ready"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/cli": "^6.1.2",
+    "@capacitor/core": "^6.1.2"
+  }
+}

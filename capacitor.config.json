@@ -1,0 +1,13 @@
+{
+  "appId": "com.basstune.pro",
+  "appName": "BassTune Pro",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "android": {
+    "backgroundColor": "#030305",
+    "allowMixedContent": false
+  },
+  "server": {
+    "androidScheme": "https"
+  }
+}
